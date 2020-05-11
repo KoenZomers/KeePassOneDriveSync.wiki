@@ -1,7 +1,3 @@
-# KeePass OneDrive Sync
-
-## Version History
-
 Version 2.0.2.5 - February 18, 2019
 
 - Enabled TLS 1.2 to be used to resolve [issue 72](https://github.com/KoenZomers/KeePassOneDriveSync/issues/72)
