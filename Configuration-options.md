@@ -1,5 +1,3 @@
-### Configuration options
-
 Under Tools -> OneDrive Sync Options you will find all the KeePass databases that are set up for synchronization through the plugin. Note that the local file path is the key of the configuration for the synchronization. This means that if you would move the locally stored KeePass database, you will have to set up the synchronization with OneDrive again.
 
 ![](https://github.com/KoenZomers/KeePassOneDriveSync/blob/master/Screenshots/KeePassOneDriveSyncOptions.png)
