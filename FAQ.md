@@ -10,7 +10,7 @@ Another option to share a KeePass database is to upload it to a SharePoint site 
 
 ### KeePass OneDrive Sync doesn't work through my proxy! ###
 
- See the Proxy Issues section in [Troubleshooting](./Troubleshooting.md)
+ See the Proxy Issues section in [Troubleshooting](https://github.com/KoenZomers/KeePassOneDriveSync/wiki/Troubleshooting#proxy-issues)
 
 ### Can you make a version that works on non Windows machines? ###
 
