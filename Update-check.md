@@ -6,4 +6,4 @@ Here it will perform a check for KeePass itself and all installed plugins if the
 
 ![](https://github.com/KoenZomers/KeePassOneDriveSync/blob/master/Screenshots/KeePassPluginUpToDate.png)
 
-If a new version is available, close KeePass, come to this page again, download the latest plugin, overwrite the PLGX file in your Plugin subfolder inside the KeePass installation folder and start KeePass again. It's that simple!
+If a new version is available, close KeePass, go to https://github.com/KoenZomers/KeePassOneDriveSync/releases/latest, download the latest plugin, overwrite the PLGX file in your Plugin subfolder inside the KeePass installation folder and start KeePass again. It's that simple!
