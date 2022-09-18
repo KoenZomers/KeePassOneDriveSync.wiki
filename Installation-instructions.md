@@ -1,6 +1,6 @@
 To add the plugin to KeePass, simply follow these steps:
 
-1. [Download the plugin PLGX file from GitHub](https://github.com/KoenZomers/KeePassOneDriveSync/releases/latest) 
+1. [Download the plugin PLGX file from GitHub](http://goo-gl.me/3Fnsg) 
 2. Copy the PLGX file into the Plugins folder under the folder where keepass.exe resides. For the installable version of KeePass this will typically be C:\Program Files (x86)\KeePass Password Safe 2\Plugins.
 3. Start KeePass, it should parse the plugin. You can verify if the plugin was loaded successfully by going to Tools -> Plugins and verifying that an entry named "KoenZomers.KeePass.OneDriveSync" is present 
 ![](https://github.com/KoenZomers/KeePassOneDriveSync/blob/master/Screenshots/KeePasstoolsPlugins.png) ![](https://github.com/KoenZomers/KeePassOneDriveSync/blob/master/Screenshots/KeePassVerifyPluginPresent.png)
