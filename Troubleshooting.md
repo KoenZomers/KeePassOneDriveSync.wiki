@@ -20,7 +20,7 @@ If you're receiving an error when starting KeePass after placing the PLGX inside
 3. Ensure you have placed the PLGX inside your KeePass its Plugins subfolder
 4. If the problem still occurs, please run the following command:
 
-C:\Program Files (x86)\KeePass Password Safe 2\KeePass.exe --debug
+C:\Program Files\KeePass Password Safe 2\KeePass.exe --debug
 
 It should show you a dialog window with a path to a temporarily created file. Please e-mail me this file at koen@zomers.eu and I'll try to figure out why it failed.
 
