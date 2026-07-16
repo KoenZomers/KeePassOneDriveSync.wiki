@@ -8,7 +8,7 @@ The following issues are known issues:
 
 ### Try this first ###
 
-If running into issues syncing after it has worked, try deleting the database specific configuration in KeePass via Tools -> OneDriveSync Options -> right click on the line with the database having sync problems and delete it. Close the dialogs so you're back in the main KeePass window and hit CTRL+S. This should pop up the KeePass OneDriveSync sync wizard again. Go through it, use the recommended Graph API provider and see if the issue is gone. In 99% of the cases doing this resolves any issues.
+If running into issues syncing after it has worked, try deleting the database specific configuration in KeePass via Tools -> OneDriveSync Options -> right click on the line with the database having sync problems and delete it. Close the dialogs so you're back in the main KeePass window and hit CTRL+S. This should pop up the KeePass OneDriveSync sync wizard again. Go through it and see if the issue is gone. In 99% of the cases doing this resolves any issues.
 
 ### Generate debugging information ###
 
