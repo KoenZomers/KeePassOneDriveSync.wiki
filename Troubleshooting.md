@@ -4,6 +4,7 @@ The following issues are known issues:
 
 - Removing custom icons and then syncing the database again will return the removed icons. This is a defect in KeePass itself and not something I can fix.
 - Removing history items of an entry in KeePass and then syncing the database again will return the removed history entries. This is also a defect in KeePass itself and not something I can fix.
+- Choosing a custom database color on your KeePass database does not sync along to other devices. This is a shortcoming in KeePass itself.
 
 ### Try this first ###
 
