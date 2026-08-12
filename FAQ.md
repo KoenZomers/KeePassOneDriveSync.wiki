@@ -2,11 +2,11 @@
 
 ### Can I share one KeePass database with friends/co-workers/family without having to share my credentials to my OneDrive? ###
 
-Yes! You can simply share the KeePass database or its entire folder on your OneDrive Personal or OneDrive for Business site. Be sure to share it with the people you want to share the KeePass database with by entering their e-mail addresses. Sharing the database through a shareable link will not work for this plugin.
+Yes! You can simply share the KeePass database on your OneDrive Personal, OneDrive for Business or SharePoint Online site. You can do this using the standard built in "Copy link" or "Share" functionality. Share it with the people you want to share the KeePass database with by entering their e-mail addresses, providing "Edit" access. Choose to copy the link coming forward from the sharing and pass that link on to the people you would like to have access to your KeePass database.
 
-Now simply have the other person do a File -> Open -> Open from OneDrive (ctrl+alt+o), have them log in to their own OneDrive Personal / OneDrive for Business site preferably using the Graph API, click on the "Shared with me" tab in the OneDrive file picker dialog and select the database that was shared. Note that it can take a few minutes between creating a new shared item and it actually showing up in the dialog. You can hit F5 to refresh the list to see when it shows up if it doesn't right-away.
+Now simply have the other person do a File -> Open -> Open from OneDrive (ctrl+alt+o), have them choose the OneDrive & OneDrive for Business option, authenticate using their own credentials and click on the "Shared through URL" tab in the OneDrive file picker dialog. Paste in the sharing link that was the result of your action above and click Validate to ensure that the user has access to your KeePass database through the sharing link you created.
 
-Another option to share a KeePass database is to upload it to a SharePoint site on a SharePoint farm that supports ACS / Low Trust. You can then just share the Client ID / Client Secret which gives access to the database location to give others access to it as well.
+For SharePoint On-premises, if the SharePoint farm is set up to suppors ACS / Low Trust, this will be the only option to share the KeePass database. You can then just share the Client ID / Client Secret which gives access to the database location to give others access to it as well.
 
 ### KeePass OneDrive Sync doesn't work through my proxy! ###
 
@@ -42,8 +42,6 @@ The token in this config file is encrypted using built-in Windows encryption and
 
 Communication with the storage providers happens via my [OneDriveAPI](https://github.com/KoenZomers/OneDriveAPI) open source API, as you can see in the [package reference](https://github.com/KoenZomers/KeePassOneDriveSync/blob/master/KoenZomers.KeePass.OneDriveSync/packages.config). If you want to see exactly where it specifies which services to communicate with, see here:
 
-- [OneDrive for Business](https://github.com/KoenZomers/OneDriveAPI/blob/master/Api/OneDriveForBusinessO365Api.cs)
-- [OneDrive Consumer](https://github.com/KoenZomers/OneDriveAPI/blob/master/Api/OneDriveConsumerApi.cs)
 - [Microsoft Graph API](https://github.com/KoenZomers/OneDriveAPI/blob/master/Api/OneDriveGraphApi.cs)
 
 You will find the URLs of the services it communicates with at the top of each file. You can see that these are all Microsoft owned and managed services and all communicate through HTTPS.
